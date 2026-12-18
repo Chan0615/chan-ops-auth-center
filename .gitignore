@@ -1,0 +1,32 @@
+# Local configuration and secrets
+**/config.yaml
+**/config.local.yaml
+!**/config.example.yaml
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/config/jwks.json
+
+# Go build and test output
+**/*.exe
+**/*.test
+**/*.tsbuildinfo
+coverage.out
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Logs and local runtime data
+**/*.log
+**/logs/
+
+# Editors and operating system files
+.idea/
+.vscode/
+.openidea/
+.DS_Store
+Thumbs.db
+*.swp
